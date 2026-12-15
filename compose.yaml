@@ -9,7 +9,7 @@ services:
     build: ./catalogue
     image: sivateja996310/catalogue:1.0.0
     container_name: catalogue
-    environment:
+    environment: 
       MONGO_URL: mongodb://mongodb:27017/catalogue
     depends_on:
     - mongodb
